@@ -1,0 +1,40 @@
+﻿@model StudentCRUDMVC.Models.StudentModel
+@{
+    ViewBag.Title = "UpdateStudentDetails";
+}
+
+<h2>UpdateStudentDetails</h2>
+
+@using (Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.LabelFor(e => e.Id) </td>
+            <td>@Html.EditorFor(e => e.Id) </td>
+            <td>@Html.ValidationMessageFor(e => e.Id) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Name) </td>
+            <td>@Html.EditorFor(e => e.Name) </td>
+            <td>@Html.ValidationMessageFor(e => e.Name) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Roll_No) </td>
+            <td>@Html.EditorFor(e => e.Roll_No) </td>
+            <td>@Html.ValidationMessageFor(e => e.Roll_No) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Course) </td>
+            <td>@Html.EditorFor(e => e.Course) </td>
+            <td>@Html.ValidationMessageFor(e => e.Course) </td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Marks) </td>
+            <td>@Html.EditorFor(e => e.Marks) </td>
+            <td>@Html.ValidationMessageFor(e => e.Marks) </td>
+        </tr>
+        <tr>
+            <td><input type="Submit" value="Update" /></td>
+        </tr>
+    </table>
+}
